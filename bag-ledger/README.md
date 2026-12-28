@@ -25,7 +25,7 @@ Type `/bl` to open it.
   [Syndicator](https://www.curseforge.com/wow/addons/syndicator) and
   [Auctionator](https://www.curseforge.com/wow/addons/auctionator), but doesn't need them.
 - Some checks may only work with the game in English.
-- Something wrong? Type `/bl debug` and send the text along with what happened.
+- Something wrong? Open the settings page (`/bl config`), choose **Make a report** under Help, and send the text along with what happened. `/bl debug` does the same.
 
 ## Licence
 
