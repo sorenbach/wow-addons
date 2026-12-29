@@ -24,6 +24,7 @@ Type `/bl` to open it.
 - It works better with [Baganator](https://www.curseforge.com/wow/addons/baganator),
   [Syndicator](https://www.curseforge.com/wow/addons/syndicator) and
   [Auctionator](https://www.curseforge.com/wow/addons/auctionator), but doesn't need them.
+  In EllesmereUI Bags, it can add icons and a Sell and a Destroy category.
 - Some checks may only work with the game in English.
 - Something wrong? Open the settings page (`/bl config`), choose **Make a report** under Help, and send the text along with what happened. `/bl debug` does the same.
 
