@@ -5,7 +5,7 @@ sell it, auction it, send it to an alt, store it, use it, keep it or destroy it.
 
 ## [Download the newest version](https://github.com/sorenbach/wow-addons/releases/download/bag-ledger/BagLedger.zip)
 
-This link always gives the newest version. [What's new](https://github.com/sorenbach/wow-addons/releases/tag/bag-ledger)
+This link always gives the newest version. [What's new, and all earlier changes](CHANGELOG.md)
 
 ## Install or update
 
@@ -21,6 +21,7 @@ Type `/bl` to open it.
 
 - This is an early version. **Look twice before you destroy something.**
 - Nothing is moved, sold or destroyed until you click. You send mails and post auctions yourself.
+- In the window, Shift+click an item for its Wowhead address. Ctrl+click **Destroy** or **Disenchant** to skip "Sure?". Both can be turned off in the settings.
 - It works better with [Baganator](https://www.curseforge.com/wow/addons/baganator),
   [Syndicator](https://www.curseforge.com/wow/addons/syndicator) and
   [Auctionator](https://www.curseforge.com/wow/addons/auctionator), but doesn't need them.
