@@ -3,6 +3,24 @@
 Newest first. Your version is at the top of the settings page (`/bl config`).
 [Download the newest version](https://github.com/sorenbach/wow-addons/releases/download/bag-ledger/BagLedger.zip)
 
+## 0.38 (30 December 2026)
+
+**New**
+- Bag Ledger checks whether Auctionator, Baganator, Syndicator and EllesmereUI Bags still have what it uses. If something is missing, it tells you once what doesn't work and which add-on to update.
+- **Check other add-ons** under Help in the settings shows this at any time, and the setup guide and the report show it too. They also say why an add-on isn't running: not installed, turned off, or out of date.
+
+**Changed**
+- With Shift held, the tooltip no longer repeats the auction price that Auctionator already shows. If you turned that off in Auctionator, Bag Ledger still shows it.
+- If you use BugGrabber, errors in Bag Ledger show up there too.
+- The add-on's files are now sorted into folders. Close WoW completely before you update. You can delete the old `BagLedger` folder in `AddOns` first: your settings and marks are kept somewhere else.
+
+**Fixed**
+- Items the game doesn't let you destroy, such as artifact weapons and Mythic Keystones, are no longer listed under Destroy. They say to sell them if a vendor takes them, and to store them if not.
+- If the game refuses to destroy an item three times, Bag Ledger stops suggesting it.
+- Items the auction house doesn't take leave the Auction list as soon as you are there.
+- Items the bank doesn't take are no longer listed to move there while you are at the bank.
+- Nothing without a vendor price is listed under Sell.
+
 ## 0.37 (29 December 2026)
 
 **New**
