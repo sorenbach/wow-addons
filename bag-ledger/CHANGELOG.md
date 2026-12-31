@@ -1,7 +1,12 @@
 # Bag Ledger: what changed
 
 Newest first. Your version is at the top of the settings page (`/bl config`).
-[Download the newest version](https://github.com/sorenbach/wow-addons/releases/download/bag-ledger/BagLedger.zip)
+
+## 0.39 (31 December 2026)
+
+**Changed**
+- The licence now also allows official copies on CurseForge and Wago Addons, where Bag Ledger may appear later. What you may do with it stays the same.
+- The advice and the buttons are the same as in 0.38.
 
 ## 0.38 (30 December 2026)
 
